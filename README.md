@@ -2,9 +2,9 @@
 
 # `Neuroxil`
 
-### Hey :) I'm **Sepehr**, better known online as **Neuroxil**.
+### Hey, I'm **Sepehr**, better known online as **Neuroxil**.
 
-**Full-Stack Developer · Hardware/Software Enthusiast **
+**Full-Stack Developer · Hardware/Software Enthusiast**
 
 I build software, experiment with systems, break things, figure out why they broke, and then build something even more complicated.
 
