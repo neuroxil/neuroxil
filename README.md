@@ -6,7 +6,7 @@
 
 **Full-Stack Developer · Hardware/Software Enthusiast**
 
-I build software, experiment with systems, break things, figure out why they broke, and then build something even more complicated.
+I build software, experiment with systems, break things, figure out why they broke, and then build something even more complicated. (i hate docker)
 
 <br/>
 
@@ -46,9 +46,9 @@ Interests   : Programming, Linux, Android, Hardware & Music
 Currently   : Building things that probably didn't need to exist
 ```
 
-I'm a developer who enjoys working across the entire stack — from frontend interfaces to backend services, databases, servers, Linux systems and hardware.
+Im a developer who enjoys working across the entire stack - from frontend interfaces to backend services, databases, servers, Linux systems and hardware
 
-I like understanding **how things actually work**, not just how to use them.
+I like understanding how things actually work
 
 ---
 
@@ -120,7 +120,7 @@ I like understanding **how things actually work**, not just how to use them.
 
 # ⚙️ Backend & Databases
 
-I enjoy building the parts users don't see.
+I enjoy building the parts users don't see
 
 ```text
 REST APIs
@@ -179,7 +179,7 @@ Server-side applications
 
 </div>
 
-I build automation around:
+I build automations around:
 
 - Telegram bots
 - REST APIs
@@ -196,23 +196,14 @@ I build automation around:
 
 # 🐧 Linux & Systems
 
-Linux isn't just an OS to me.
-
-It's where I go when I want to understand what's **actually happening**.
-
 <div align="center">
 
-<a href="https://www.debian.org/">
-<img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
 </a>
 <a href="https://ubuntu.com/">
 <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
 </a>
 <a href="https://archlinux.org/">
 <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" />
-</a>
-<a href="https://linuxmint.com/">
-<img src="https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white" />
 </a>
 <a href="https://www.docker.com/">
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
@@ -229,8 +220,6 @@ It's where I go when I want to understand what's **actually happening**.
 ---
 
 # 📱 Android
-
-I enjoy going deeper into Android than simply installing apps.
 
 <div align="center">
 
@@ -264,12 +253,6 @@ I enjoy going deeper into Android than simply installing apps.
 <a href="https://www.jetbrains.com/pycharm/">
 <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" />
 </a>
-<a href="https://www.jetbrains.com/webstorm/">
-<img src="https://img.shields.io/badge/WebStorm-000000?style=for-the-badge&logo=webstorm&logoColor=white" />
-</a>
-<a href="https://www.jetbrains.com/rider/">
-<img src="https://img.shields.io/badge/Rider-000000?style=for-the-badge&logo=rider&logoColor=white" />
-</a>
 <a href="https://www.sublimetext.com/">
 <img src="https://img.shields.io/badge/Sublime_Text-FF9800?style=for-the-badge&logo=sublimetext&logoColor=white" />
 </a>
@@ -299,9 +282,6 @@ I enjoy going deeper into Android than simply installing apps.
 </a>
 <a href="https://archlinux.org/">
 <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" />
-</a>
-<a href="https://linuxmint.com/">
-<img src="https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white" />
 </a>
 <a href="https://www.microsoft.com/windows/">
 <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
